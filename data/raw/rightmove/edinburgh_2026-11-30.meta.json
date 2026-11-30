@@ -1,0 +1,10 @@
+{
+  "captured_at": "2026-11-30T19:31:33.150895+00:00",
+  "snapshot_date": "2026-11-30",
+  "location_identifier": "REGION^475",
+  "location_name": "Edinburgh",
+  "reported_total": 1828,
+  "collected": 1828,
+  "warnings": [],
+  "file": "/home/runner/work/rightmove-house-prices/rightmove-house-prices/data/raw/rightmove/edinburgh_2026-11-30.parquet"
+}
